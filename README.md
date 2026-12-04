@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani19052007/leetcode_learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -42,4 +43,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Bharani19052007/leetcode_learning/tree/master/2331-evaluate-boolean-binary-tree) |
+## String
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani19052007/leetcode_learning/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani19052007/leetcode_learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
