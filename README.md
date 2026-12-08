@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
 | [0931-minimum-falling-path-sum](https://github.com/Bharani19052007/leetcode_learning/tree/master/0931-minimum-falling-path-sum) |
+| [2256-minimum-average-difference](https://github.com/Bharani19052007/leetcode_learning/tree/master/2256-minimum-average-difference) |
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/Bharani19052007/leetcode_learning/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 ## Dynamic Programming
 |  |
@@ -58,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bharani19052007/leetcode_learning/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Bharani19052007/leetcode_learning/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
