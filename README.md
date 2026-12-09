@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
 | [0931-minimum-falling-path-sum](https://github.com/Bharani19052007/leetcode_learning/tree/master/0931-minimum-falling-path-sum) |
 | [2256-minimum-average-difference](https://github.com/Bharani19052007/leetcode_learning/tree/master/2256-minimum-average-difference) |
+| [3131-find-the-integer-added-to-array-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/Bharani19052007/leetcode_learning/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 ## Dynamic Programming
 |  |
