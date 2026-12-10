@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/Bharani19052007/leetcode_learning/tree/master/0931-minimum-falling-path-sum) |
 | [2256-minimum-average-difference](https://github.com/Bharani19052007/leetcode_learning/tree/master/2256-minimum-average-difference) |
 | [2388-replace-elements-in-an-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
+| [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/Bharani19052007/leetcode_learning/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 ## Dynamic Programming
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
 | [2388-replace-elements-in-an-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
+| [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Stack
 |  |
 | ------- |
@@ -63,8 +65,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bharani19052007/leetcode_learning/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Bharani19052007/leetcode_learning/tree/master/2256-minimum-average-difference) |
+## Binary Search
+|  |
+| ------- |
+| [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
+## Sorting
+|  |
+| ------- |
+| [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
 <!---LeetCode Topics End-->
