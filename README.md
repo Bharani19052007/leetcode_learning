@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Bharani19052007/leetcode_learning/tree/master/0041-first-missing-positive) |
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
 | [0931-minimum-falling-path-sum](https://github.com/Bharani19052007/leetcode_learning/tree/master/0931-minimum-falling-path-sum) |
 | [2256-minimum-average-difference](https://github.com/Bharani19052007/leetcode_learning/tree/master/2256-minimum-average-difference) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Bharani19052007/leetcode_learning/tree/master/0041-first-missing-positive) |
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
 | [2388-replace-elements-in-an-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
