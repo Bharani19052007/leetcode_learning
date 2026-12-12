@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/Bharani19052007/leetcode_learning/tree/master/0041-first-missing-positive) |
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
+| [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
 | [0931-minimum-falling-path-sum](https://github.com/Bharani19052007/leetcode_learning/tree/master/0931-minimum-falling-path-sum) |
 | [2256-minimum-average-difference](https://github.com/Bharani19052007/leetcode_learning/tree/master/2256-minimum-average-difference) |
 | [2388-replace-elements-in-an-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/Bharani19052007/leetcode_learning/tree/master/0041-first-missing-positive) |
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
+| [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
 | [2388-replace-elements-in-an-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Stack
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bharani19052007/leetcode_learning/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani19052007/leetcode_learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4346-subsequence-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
@@ -83,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4150-sort-integers-by-binary-reflection](https://github.com/Bharani19052007/leetcode_learning/tree/master/4150-sort-integers-by-binary-reflection) |
@@ -94,4 +98,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+## Trie
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
+## Bucket Sort
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
+## Counting
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
 <!---LeetCode Topics End-->
