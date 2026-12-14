@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
 | [1954-replace-all-digits-with-characters](https://github.com/Bharani19052007/leetcode_learning/tree/master/1954-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bharani19052007/leetcode_learning/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2243-check-if-all-as-appears-before-all-bs](https://github.com/Bharani19052007/leetcode_learning/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani19052007/leetcode_learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4346-subsequence-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
 ## Simulation
