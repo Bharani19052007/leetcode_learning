@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Bharani19052007/leetcode_learning/tree/master/0041-first-missing-positive) |
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
 | [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
+| [0861-flipping-an-image](https://github.com/Bharani19052007/leetcode_learning/tree/master/0861-flipping-an-image) |
 | [0931-minimum-falling-path-sum](https://github.com/Bharani19052007/leetcode_learning/tree/master/0931-minimum-falling-path-sum) |
 | [2103-find-all-groups-of-farmland](https://github.com/Bharani19052007/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/Bharani19052007/leetcode_learning/tree/master/2256-minimum-average-difference) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0861-flipping-an-image](https://github.com/Bharani19052007/leetcode_learning/tree/master/0861-flipping-an-image) |
 | [0931-minimum-falling-path-sum](https://github.com/Bharani19052007/leetcode_learning/tree/master/0931-minimum-falling-path-sum) |
 | [2103-find-all-groups-of-farmland](https://github.com/Bharani19052007/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 ## Hash Table
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0861-flipping-an-image](https://github.com/Bharani19052007/leetcode_learning/tree/master/0861-flipping-an-image) |
 | [2388-replace-elements-in-an-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani19052007/leetcode_learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
@@ -98,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0861-flipping-an-image](https://github.com/Bharani19052007/leetcode_learning/tree/master/0861-flipping-an-image) |
 | [4346-subsequence-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
 ## Math
 |  |
@@ -143,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2083-three-divisors](https://github.com/Bharani19052007/leetcode_learning/tree/master/2083-three-divisors) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0861-flipping-an-image](https://github.com/Bharani19052007/leetcode_learning/tree/master/0861-flipping-an-image) |
 <!---LeetCode Topics End-->
