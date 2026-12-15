@@ -9,12 +9,15 @@ class Solution {
                 left++;
                 right--;
             }
-        }
-        for(int i=0;i<image.length;i++){
-            for(int j=0;j<image[0].length;j++){
+            for(int j=0;j<image[i].length;j++){
                 image[i][j]=1-image[i][j];
             }
         }
+        /*for(int i=0;i<image.length;i++){
+            for(int j=0;j<image[0].length;j++){
+                image[i][j]=1-image[i][j];
+            }
+        }*/
         return image;
     }
 }
