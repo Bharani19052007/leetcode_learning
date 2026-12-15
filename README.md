@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [2083-three-divisors](https://github.com/Bharani19052007/leetcode_learning/tree/master/2083-three-divisors) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
@@ -123,4 +124,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2103-find-all-groups-of-farmland](https://github.com/Bharani19052007/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
+## Enumeration
+|  |
+| ------- |
+| [2083-three-divisors](https://github.com/Bharani19052007/leetcode_learning/tree/master/2083-three-divisors) |
+## Number Theory
+|  |
+| ------- |
+| [2083-three-divisors](https://github.com/Bharani19052007/leetcode_learning/tree/master/2083-three-divisors) |
+## Prime Factorization
+|  |
+| ------- |
+| [2083-three-divisors](https://github.com/Bharani19052007/leetcode_learning/tree/master/2083-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [2083-three-divisors](https://github.com/Bharani19052007/leetcode_learning/tree/master/2083-three-divisors) |
 <!---LeetCode Topics End-->
