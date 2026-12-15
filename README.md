@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
+| [0874-backspace-string-compare](https://github.com/Bharani19052007/leetcode_learning/tree/master/0874-backspace-string-compare) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani19052007/leetcode_learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
+| [0874-backspace-string-compare](https://github.com/Bharani19052007/leetcode_learning/tree/master/0874-backspace-string-compare) |
 | [1954-replace-all-digits-with-characters](https://github.com/Bharani19052007/leetcode_learning/tree/master/1954-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bharani19052007/leetcode_learning/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/Bharani19052007/leetcode_learning/tree/master/2243-check-if-all-as-appears-before-all-bs) |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0861-flipping-an-image](https://github.com/Bharani19052007/leetcode_learning/tree/master/0861-flipping-an-image) |
+| [0874-backspace-string-compare](https://github.com/Bharani19052007/leetcode_learning/tree/master/0874-backspace-string-compare) |
 | [2388-replace-elements-in-an-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani19052007/leetcode_learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
@@ -102,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0861-flipping-an-image](https://github.com/Bharani19052007/leetcode_learning/tree/master/0861-flipping-an-image) |
+| [0874-backspace-string-compare](https://github.com/Bharani19052007/leetcode_learning/tree/master/0874-backspace-string-compare) |
 | [4346-subsequence-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
 ## Math
 |  |
