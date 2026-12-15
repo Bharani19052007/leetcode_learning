@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
 | [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
 | [0931-minimum-falling-path-sum](https://github.com/Bharani19052007/leetcode_learning/tree/master/0931-minimum-falling-path-sum) |
+| [2103-find-all-groups-of-farmland](https://github.com/Bharani19052007/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/Bharani19052007/leetcode_learning/tree/master/2256-minimum-average-difference) |
 | [2388-replace-elements-in-an-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0931-minimum-falling-path-sum](https://github.com/Bharani19052007/leetcode_learning/tree/master/0931-minimum-falling-path-sum) |
+| [2103-find-all-groups-of-farmland](https://github.com/Bharani19052007/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 ## Hash Table
 |  |
 | ------- |
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [2103-find-all-groups-of-farmland](https://github.com/Bharani19052007/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Bharani19052007/leetcode_learning/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Binary Tree
 |  |
@@ -116,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2103-find-all-groups-of-farmland](https://github.com/Bharani19052007/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
