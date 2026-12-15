@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2083-three-divisors](https://github.com/Bharani19052007/leetcode_learning/tree/master/2083-three-divisors) |
+| [2491-smallest-even-multiple](https://github.com/Bharani19052007/leetcode_learning/tree/master/2491-smallest-even-multiple) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2083-three-divisors](https://github.com/Bharani19052007/leetcode_learning/tree/master/2083-three-divisors) |
+| [2491-smallest-even-multiple](https://github.com/Bharani19052007/leetcode_learning/tree/master/2491-smallest-even-multiple) |
 ## Prime Factorization
 |  |
 | ------- |
