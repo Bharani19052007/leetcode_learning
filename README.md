@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Bharani19052007/leetcode_learning/tree/master/0011-container-with-most-water) |
 | [0041-first-missing-positive](https://github.com/Bharani19052007/leetcode_learning/tree/master/0041-first-missing-positive) |
 | [0496-next-greater-element-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/0496-next-greater-element-i) |
 | [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Bharani19052007/leetcode_learning/tree/master/0011-container-with-most-water) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bharani19052007/leetcode_learning/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Bharani19052007/leetcode_learning/tree/master/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Bharani19052007/leetcode_learning/tree/master/0011-container-with-most-water) |
 | [0861-flipping-an-image](https://github.com/Bharani19052007/leetcode_learning/tree/master/0861-flipping-an-image) |
 | [0874-backspace-string-compare](https://github.com/Bharani19052007/leetcode_learning/tree/master/0874-backspace-string-compare) |
 | [4346-subsequence-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
