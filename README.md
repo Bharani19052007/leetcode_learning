@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/Bharani19052007/leetcode_learning/tree/master/0692-top-k-frequent-words) |
 | [0861-flipping-an-image](https://github.com/Bharani19052007/leetcode_learning/tree/master/0861-flipping-an-image) |
 | [0931-minimum-falling-path-sum](https://github.com/Bharani19052007/leetcode_learning/tree/master/0931-minimum-falling-path-sum) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/Bharani19052007/leetcode_learning/tree/master/2103-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/Bharani19052007/leetcode_learning/tree/master/2256-minimum-average-difference) |
 | [2388-replace-elements-in-an-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2388-replace-elements-in-an-array) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0874-backspace-string-compare](https://github.com/Bharani19052007/leetcode_learning/tree/master/0874-backspace-string-compare) |
 | [1954-replace-all-digits-with-characters](https://github.com/Bharani19052007/leetcode_learning/tree/master/1954-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Bharani19052007/leetcode_learning/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/Bharani19052007/leetcode_learning/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Bharani19052007/leetcode_learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4346-subsequence-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Bharani19052007/leetcode_learning/tree/master/0443-string-compression) |
 | [0861-flipping-an-image](https://github.com/Bharani19052007/leetcode_learning/tree/master/0861-flipping-an-image) |
 | [0874-backspace-string-compare](https://github.com/Bharani19052007/leetcode_learning/tree/master/0874-backspace-string-compare) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/Bharani19052007/leetcode_learning/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [4346-subsequence-after-one-replacement](https://github.com/Bharani19052007/leetcode_learning/tree/master/4346-subsequence-after-one-replacement) |
 ## Math
 |  |
